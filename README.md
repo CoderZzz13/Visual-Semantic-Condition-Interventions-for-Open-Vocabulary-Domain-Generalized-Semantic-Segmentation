@@ -1,4 +1,5 @@
-Open-Vocabulary Domain Generalization in Semantic Segmentation (OVDG-SS) aims to train models solely on
+# Visual–Semantic Condition Interventions for Open-Vocabulary Domain-Generalized Semantic Segmentation in Urban Road Scenes
+Open-Vocabulary Domain Generalization in Seman tic Segmentation (OVDG-SS) aims to train models solely on
 source-domain data while enabling them to generalize to unseen
 visual domains and recognize unseen semantic categories. However, fixed training conditions provide limited coverage of variations in visual appearance and query vocabulary composition.
 Moreover, existing text–image correlation aggregation methods
@@ -12,7 +13,7 @@ Complementary Residual Fusion (ACRF) uses the spatial-to class serial aggregatio
 complementary residuals from spatial and class-wise aggregation
 paths through multi-evidence reliability gating. Experiments
 under both Real-to-Real and Synthetic-to-Real settings demonstrate that DCG outperforms the baseline across different visual
-backbones, unseen target domains, and query category spaces. Upon acceptance of our paper, we will make the core code publicly available; the main components have already been uploaded.
+backbones, unseen target domains, and query category spaces. **The Complete Code and Datasets will be submitted after ours paper is accepts. the main components have already been uploaded.**
 
 ## 🚀 Features
 
