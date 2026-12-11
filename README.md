@@ -1,3 +1,28 @@
+# ✨ [CVPR26-highlight] Open-Vocabulary Domain Generalization in Urban-Scene Segmentation
+
+<p align="center">
+  <a href="https://arxiv.org/pdf/2602.18853">
+    <img src="https://img.shields.io/badge/Paper-arXiv-<COLOR>.svg?logo=arxiv" />
+  </a>
+  <img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" />
+  <img src="https://img.shields.io/badge/Model-EVA--CLIP-green?logo=openai" />
+</p>
+
+
+🎉🎉🎉 (2026-04-09) Our work has been selected as CVPR 2026 Highlight.
+
+
+🎉🎉🎉 (2026-02-21) Our work has been accepted to CVPR 2026, Final reviewer scores: 6 (Acc) / 5 (Weak Acc) / 5 (Weak Acc).
+
+
+<p align="center">
+  <img src="figs/Fig1_task_intro.png" width="95%">
+</p>
+
+
+
+S²-Corr introduces a state-space powered correlation refinement module that stabilizes text–image alignment under domain shift, achieving SOTA performance on both Real-to-Real and Synthetic-to-Real OVDG-SS settings.
+
 
 ## 🚀 Features
 
