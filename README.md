@@ -1,28 +1,18 @@
-# ✨ [CVPR26-highlight] Open-Vocabulary Domain Generalization in Urban-Scene Segmentation
-
-<p align="center">
-  <a href="https://arxiv.org/pdf/2602.18853">
-    <img src="https://img.shields.io/badge/Paper-arXiv-<COLOR>.svg?logo=arxiv" />
-  </a>
-  <img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" />
-  <img src="https://img.shields.io/badge/Model-EVA--CLIP-green?logo=openai" />
-</p>
-
-
-🎉🎉🎉 (2026-04-09) Our work has been selected as CVPR 2026 Highlight.
-
-
-🎉🎉🎉 (2026-02-21) Our work has been accepted to CVPR 2026, Final reviewer scores: 6 (Acc) / 5 (Weak Acc) / 5 (Weak Acc).
-
-
-<p align="center">
-  <img src="figs/Fig1_task_intro.png" width="95%">
-</p>
-
-
-
-S²-Corr introduces a state-space powered correlation refinement module that stabilizes text–image alignment under domain shift, achieving SOTA performance on both Real-to-Real and Synthetic-to-Real OVDG-SS settings.
-
+Open-Vocabulary Domain Generalization in Semantic Segmentation (OVDG-SS) aims to train models solely on
+source-domain data while enabling them to generalize to unseen
+visual domains and recognize unseen semantic categories. However, fixed training conditions provide limited coverage of variations in visual appearance and query vocabulary composition.
+Moreover, existing text–image correlation aggregation methods
+lack explicit reliability assessment of contextual information,
+limiting their generalization ability. To address these limitations,
+we propose a Dual-Condition Generalization (DCG) framework.
+Specifically, Vocabulary Composition Intervention (VCI) dynamically expands and reorganizes the training query set to improve
+adaptability to changes in vocabulary composition. AppearanceGuidance Consistency (AGC) perturbs visual guidance feature
+statistics and enforces prediction consistency to enhance robustness to varying visual conditions. Furthermore, Anchored
+Complementary Residual Fusion (ACRF) uses the spatial-toclass serial aggregation result as an anchor and adaptively fuses
+complementary residuals from spatial and class-wise aggregation
+paths through multi-evidence reliability gating. Experiments
+under both Real-to-Real and Synthetic-to-Real settings demonstrate that DCG outperforms the baseline across different visual
+backbones, unseen target domains, and query category spaces. Upon acceptance of our paper, we will make the core code publicly available; the main components have already been uploaded.
 
 ## 🚀 Features
 
