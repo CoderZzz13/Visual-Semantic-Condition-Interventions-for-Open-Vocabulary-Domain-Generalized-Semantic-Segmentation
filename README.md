@@ -1,17 +1,17 @@
 Open-Vocabulary Domain Generalization in Semantic Segmentation (OVDG-SS) aims to train models solely on
 source-domain data while enabling them to generalize to unseen
-visual domains and recognize unseen semantic categories. However, fixed training conditions provide limited coverage of variations in visual appearance and query vocabulary composition.
+visual domains and recognize unseen semantic categories. However, fixed training conditions provide limited coverage of variations in visual appearance and query vocabulary composition.
 Moreover, existing text–image correlation aggregation methods
 lack explicit reliability assessment of contextual information,
 limiting their generalization ability. To address these limitations,
 we propose a Dual-Condition Generalization (DCG) framework.
-Specifically, Vocabulary Composition Intervention (VCI) dynamically expands and reorganizes the training query set to improve
-adaptability to changes in vocabulary composition. AppearanceGuidance Consistency (AGC) perturbs visual guidance feature
-statistics and enforces prediction consistency to enhance robustness to varying visual conditions. Furthermore, Anchored
-Complementary Residual Fusion (ACRF) uses the spatial-toclass serial aggregation result as an anchor and adaptively fuses
+Specifically, Vocabulary Composition Intervention (VCI) dynamically expands and reorganizes the training query set to improve
+adaptability to changes in vocabulary composition. Appearance Guidance Consistency (AGC) perturbs visual guidance feature
+statistics and enforces prediction consistency to enhance ro bustness to varying visual conditions. Furthermore, Anchored
+Complementary Residual Fusion (ACRF) uses the spatial-to class serial aggregation result as an anchor and adaptively fuses
 complementary residuals from spatial and class-wise aggregation
 paths through multi-evidence reliability gating. Experiments
-under both Real-to-Real and Synthetic-to-Real settings demonstrate that DCG outperforms the baseline across different visual
+under both Real-to-Real and Synthetic-to-Real settings demonstrate that DCG outperforms the baseline across different visual
 backbones, unseen target domains, and query category spaces. Upon acceptance of our paper, we will make the core code publicly available; the main components have already been uploaded.
 
 ## 🚀 Features
